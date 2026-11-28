@@ -71,8 +71,17 @@ const THINGS_TO_DO = [
         tag: "Walk",
       },
       {
-        name: "Our favourite local spots",
-        text: '<span class="todo">TODO: add your go-to café, breakfast spot, dinner spot and takeaway.</span>',
+        name: "Our favourite breakfast spots",
+        text: `<ul>
+          <li><strong>Main Beach:</strong> Hard Coffee, Hot Shots, Le Jardin (if you like crêpes)</li>
+          <li><strong>Broadbeach:</strong> Elk, Le Café Gourmand</li>
+          <li><strong>Mermaid Beach:</strong> Alchemist, Bam Bam, Sunny Boy</li>
+          <li><strong>Nobby Beach:</strong> The Oxley / BSKT, Common Supply (coffee only)</li>
+        </ul>`,
+      },
+      {
+        name: "Our favourite lunch & dinner spots",
+        text: '<span class="todo">TODO: coming soon</span>',
       },
       {
         name: "Pacific Fair",
@@ -112,7 +121,7 @@ const THINGS_TO_DO = [
           (item) => `
         <div class="card">
           <h3>${item.name}${item.tag ? ` <span class="tag">${item.tag}</span>` : ""}</h3>
-          <p>${item.text}</p>
+          <div>${item.text}</div>
           ${item.link ? `<p><a href="${item.link}" target="_blank" rel="noopener">Website ↗</a></p>` : ""}
         </div>`
         )
