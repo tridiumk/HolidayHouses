@@ -30,34 +30,6 @@ const THINGS_TO_DO = [
     ],
   },
   {
-    category: "Attractions & theme parks",
-    items: [
-      {
-        name: "SkyPoint Observation Deck",
-        text: "Level 77 of Q1 — the best view of the coast, right in Surfers.",
-        link: "https://www.skypoint.com.au/",
-        tag: "Walk",
-      },
-      {
-        name: "Theme parks",
-        text: "Sea World, Warner Bros. Movie World, Wet'n'Wild, Dreamworld and WhiteWater World are all within about 30 minutes. Book online for cheaper tickets.",
-        tag: "Drive",
-      },
-      {
-        name: "Currumbin Wildlife Sanctuary",
-        text: "Cuddle a koala, feed the lorikeets and meet native wildlife.",
-        link: "https://currumbinsanctuary.com.au/",
-        tag: "~30 min drive",
-      },
-      {
-        name: "HOTA (Home of the Arts)",
-        text: "Gallery, outdoor stage and parklands by the lake. Check what's on during your stay.",
-        link: "https://hota.com.au/",
-        tag: "Short drive",
-      },
-    ],
-  },
-  {
     category: "Eat, drink & shop",
     items: [
       {
