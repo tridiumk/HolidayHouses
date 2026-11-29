@@ -176,3 +176,16 @@ h3.subhead { font-size: 15px; text-transform: uppercase; letter-spacing: .05em; 
   .hero.has-photo { min-height: 560px; }
   .hero h1 { font-size: 44px; }
 }
+
+ol.steps { padding-left: 0; list-style: none; counter-reset: step; }
+ol.steps li { counter-increment: step; position: relative; padding-left: 34px; margin: 8px 0; }
+ol.steps li::before {
+  content: counter(step);
+  position: absolute; left: 0; top: 1px;
+  width: 24px; height: 24px; border-radius: 50%;
+  background: var(--accent-soft); color: var(--accent);
+  font-size: 13px; font-weight: 700;
+  display: grid; place-items: center;
+}
+.card h4 { margin: 14px 0 4px; font-size: 15px; }
+.note { background: var(--accent-soft); border-radius: 8px; padding: 8px 12px; }
