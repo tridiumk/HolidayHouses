@@ -14,3 +14,6 @@ Static site (no build step) deployed on Vercel. Each property has an unguessable
 - Search engines are blocked (`robots.txt`, `noindex` meta tags and `X-Robots-Tag` header in `vercel.json`).
 
 Anything highlighted yellow (`TODO:`) still needs real details.
+
+## Booking.com keep-alive Chrome extension
+`booking-keepalive/` (also zipped as `booking-keepalive.zip`) — a Chrome extension that stops Booking.com / the Extranet signing you out. Not part of the website; see `booking-keepalive/README.md` for install steps.

@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Booking.com Keep Me Signed In",
+  "version": "1.0.0",
+  "description": "Keeps your Booking.com / Extranet session alive so it doesn't sign you out while a tab is open.",
+  "permissions": ["storage", "alarms"],
+  "host_permissions": ["https://*.booking.com/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://*.booking.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "action": {
+    "default_title": "Booking.com Keep Me Signed In",
+    "default_popup": "popup.html"
+  }
+}
